@@ -110,4 +110,5 @@ zope.interface==6.2
 
 # CrewAI Multi-Agent System Dependencies
 crewai>=0.86.0
+crewai[tools]>=0.86.0
 langchain-openai>=0.3.0

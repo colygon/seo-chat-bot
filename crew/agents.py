@@ -1,6 +1,7 @@
 """SEO Analysis Agents for CrewAI"""
 
 from crewai import Agent
+from crewai_tools import BraveSearchTool
 from langchain_openai import ChatOpenAI
 
 
@@ -14,6 +15,8 @@ class SEOAgents:
             llm: Language model to use. Defaults to GPT-4 if not provided.
         """
         self.llm = llm or ChatOpenAI(model="gpt-4", temperature=0.1)
+        # Initialize BraveSearchTool for SEO research and competitor analysis
+        self.brave_search = BraveSearchTool()
 
     def technical_seo_analyst(self) -> Agent:
         """Creates a Technical SEO Analyst agent
@@ -35,6 +38,7 @@ class SEOAgents:
                      "crawling behavior. You've optimized hundreds of websites for technical "
                      "performance and have a keen eye for identifying technical bottlenecks "
                      "that impact search visibility.",
+            tools=[self.brave_search],
             verbose=True,
             allow_delegation=False,
             llm=self.llm
@@ -59,6 +63,7 @@ class SEOAgents:
                      "evaluate content quality, relevance, and expertise. You've helped countless "
                      "websites build topical authority and rank for competitive keywords through "
                      "strategic content optimization and entity-based SEO.",
+            tools=[self.brave_search],
             verbose=True,
             allow_delegation=False,
             llm=self.llm
@@ -84,6 +89,7 @@ class SEOAgents:
                      "to identify valuable link opportunities, assess link quality, and build "
                      "authoritative brand presence across the web. You understand the importance "
                      "of natural link profiles and entity-based signals in modern SEO.",
+            tools=[self.brave_search],
             verbose=True,
             allow_delegation=False,
             llm=self.llm

@@ -25,6 +25,12 @@ class SEOTasks:
         Context information:
         {context if context else "No additional context provided"}
 
+        You have access to BraveSearchTool for real-time research. Use it to:
+        - Look up current technical SEO best practices and guidelines
+        - Research competitor technical implementations
+        - Find the latest Core Web Vitals benchmarks and recommendations
+        - Discover technical SEO tools and solutions
+
         Focus on:
         1. Technical SEO factors (crawlability, indexability, site speed)
         2. Site architecture and URL structure
@@ -62,6 +68,13 @@ class SEOTasks:
 
         Context information:
         {context if context else "No additional context provided"}
+
+        You have access to BraveSearchTool for real-time research. Use it to:
+        - Research trending keywords and search intent patterns
+        - Analyze competitor content strategies and gaps
+        - Find content best practices and E-E-A-T guidelines
+        - Discover semantic keyword opportunities and related entities
+        - Look up content optimization case studies
 
         Focus on:
         1. Content quality, depth, and relevance
@@ -101,6 +114,13 @@ class SEOTasks:
 
         Context information:
         {context if context else "No additional context provided"}
+
+        You have access to BraveSearchTool for real-time research. Use it to:
+        - Research competitor backlink profiles and strategies
+        - Find link building opportunities and high-authority sites
+        - Discover digital PR opportunities and industry publications
+        - Look up domain authority metrics and benchmarks
+        - Research brand mention strategies and entity building tactics
 
         Focus on:
         1. Backlink profile quality and diversity
